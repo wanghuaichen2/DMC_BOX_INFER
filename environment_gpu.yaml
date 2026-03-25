@@ -1,0 +1,21 @@
+name: dmc_infer
+channels:
+  - pytorch
+  - nvidia
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - torchaudio=2.0.2
+  - pytorch-cuda=11.8
+  - numpy
+  - pyyaml
+  - datetime
+  - pip
+  - pip:
+    - open3d
+    - easydict
+    - timm
+    - scikit-image
