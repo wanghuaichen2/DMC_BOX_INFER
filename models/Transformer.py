@@ -6,7 +6,7 @@ from timm.models.layers import DropPath,trunc_normal_
 from .dgcnn_group import DGCNN_Grouper
 from utils.logger import *
 import numpy as np
-from cpu_ops import KNN
+from utils.cpu_ops import KNN
 
 knn = KNN(k=8, transpose_mode=False)
 

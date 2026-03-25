@@ -1,6 +1,6 @@
 import torch
 from torch import nn
-from cpu_ops import KNN, furthest_point_sample, gather_operation
+from utils.cpu_ops import KNN, furthest_point_sample, gather_operation
 
 knn = KNN(k=16, transpose_mode=False)
 

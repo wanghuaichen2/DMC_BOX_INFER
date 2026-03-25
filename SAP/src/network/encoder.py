@@ -2,7 +2,7 @@ import torch
 import torch.nn as nn
 import numpy as np
 from ..network.unet3d import UNet3D
-from cpu_ops import scatter_mean, scatter_max
+from utils.cpu_ops import scatter_mean, scatter_max
 from ..network.utils import get_embedder, normalize_3d_coordinate,\
 coordinate2index, ResnetBlockFC, normalize_coordinate
 

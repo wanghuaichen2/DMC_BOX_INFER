@@ -1,6 +1,6 @@
 import torch
 from torch import nn
-from cpu_ops import furthest_point_sample, gather_operation
+from utils.cpu_ops import furthest_point_sample, gather_operation
 from .Transformer import PCTransformer
 from .build import MODELS
 from SAP.src.model import PSR2Mesh
